@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cardápio de Cookies</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(135deg, #fbe9e7, #fff3e0);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+    }
+
+    .menu {
+      background: #ffffff;
+      width: 90%;
+      max-width: 900px;
+      border-radius: 16px;
+      padding: 32px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    }
+
+    .menu h1 {
+      text-align: center;
+      color: #5d4037;
+      margin-bottom: 8px;
+    }
+
+    .menu p {
+      text-align: center;
+      color: #8d6e63;
+      margin-bottom: 32px;
+    }
+
+    .cookies {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 24px;
+    }
+
+    
+    .cookie-card {
+      background: #fff8f6;
+      border-radius: 14px;
+      padding: 20px;
+      text-align: center;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .cookie-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+    }
+
+    .cookie-card h2 {
+      color: #6d4c41;
+      margin-bottom: 8px;
+      font-size: 1.2rem;
+    }
+
+    .cookie-card p {
+      color: #7b5e57;
+      font-size: 0.95rem;
+      margin-bottom: 12px;
+    }
+
+    .price {
+      font-weight: bold;
+      font-size: 1.1rem;
+      color: #d84315;
+    }
+
+    footer {
+      margin-top: 32px;
+      text-align: center;
+      font-size: 0.85rem;
+      color: #a1887f;
+    }
+
+    .fornada {
+  margin-top: 40px;
+  text-align: center;
+  font-size: 1.4rem;
+  font-weight: bold;
+  letter-spacing: 2px;
+  color: #6d4c41;
+}
+
+
+  </style>
+</head>
+<body>
+  <div class="menu">
+    <h1> Cardápio de Cookies 🍪</h1>
+    <p>Feitos com carinho, crocantes por fora e macios por dentro</p>
+
+    <div class="cookies">
+      <div class="cookie-card">
+        <h2>Chocolate Tradicional</h2>
+        <p>Cookie clássico com gotas de chocolate meio amargo</p>
+        <div class="price">R$ 15,00</div>
+      </div>
+
+      <div class="cookie-card">
+        <h2>Red Velvet</h2>
+        <p>Massa vermelha aveludada com brigadeiro de cream cheese</p>
+        <div class="price">R$ 15,00</div>
+      </div>
+
+      <!-- <div class="cookie-card">
+        <h2>Ninho com Nutella</h2>
+        <p>Cookie de leite Ninho recheado com Nutella</p>
+        <div class="price">R$ 9,00</div>
+      </div>
+
+      <div class="cookie-card">
+        <h2>Doce de Leite</h2>
+        <p>Massa amanteigada com recheio cremoso</p>
+        <div class="price">R$ 8,00</div>
+      </div>
+
+      <div class="cookie-card">
+        <h2>Aveia com Chocolate</h2>
+        <p>Opção equilibrada com aveia e chocolate 50%</p>
+        <div class="price">R$ 7,50</div>
+      </div> -->
+    </div>
+
+<div class="fornada">
+  🍪 DOCE FORNADA 🍪
+</div>
+    <footer>
+      © 2026 • Cookies artesanais
+    </footer>
+  </div>
+</body>
+</html>
